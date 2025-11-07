@@ -24,6 +24,11 @@ epoch = 3.1
 path = 'contracts/domain-referral.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.domain-watch]
+path = 'contracts/domain-watch.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
