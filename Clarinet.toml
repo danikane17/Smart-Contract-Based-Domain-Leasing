@@ -1,0 +1,43 @@
+[project]
+name = 'Smart-Contract-Based-Domain-Leasing'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Smart-Contract-Based-Domain-Leasing]
+path = 'contracts/Smart-Contract-Based-Domain-Leasing.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.domain-marketplace]
+path = 'contracts/domain-marketplace.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.domain-reputation]
+path = 'contracts/domain-reputation.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.domain-referral]
+path = 'contracts/domain-referral.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.domain-watch]
+path = 'contracts/domain-watch.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
